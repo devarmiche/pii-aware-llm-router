@@ -19,8 +19,5 @@ docker compose up   # http://localhost:8501
 
 Local dev: `uv sync && uv run streamlit run src/app.py`.
 
-## Results
 
-Measured anonymizer accuracy, router quality vs. cost, and a sensitivity analysis: [`docs/BUSINESS_CASE.md`](docs/BUSINESS_CASE.md). Headline: the sovereignty gate keeps everything local, but local fails outright (not degrades) past ~50k characters on CPU-only hardware — API is what's actually usable at real document sizes (§5).
-
-Feature-complete portfolio POC · [MIT](LICENSE)
+[MIT](LICENSE)
