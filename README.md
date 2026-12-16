@@ -1,6 +1,6 @@
 # pii-aware-llm-router
 
-Document Q&A that anonymizes PII locally, then routes each question to a local model or a frontier API under an explicit, auditable sovereignty/cost rule — not a black-box classifier. Every call is logged, so the trade-off in [`docs/BUSINESS_CASE.md`](docs/BUSINESS_CASE.md) is measured, not estimated.
+Document Q&A that anonymizes PII locally, then routes each question to a local model or a frontier API under an explicit, auditable sovereignty/cost rule. Every call is logged, so the trade-off in [`docs/BUSINESS_CASE.md`](docs/BUSINESS_CASE.md) is measured, not estimated.
 
 ```mermaid
 flowchart LR
